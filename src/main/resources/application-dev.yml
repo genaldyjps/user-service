@@ -1,0 +1,15 @@
+# =============================================================================
+# DEV Environment Configuration
+# =============================================================================
+
+spring:
+  data:
+    mongodb:
+      uri: mongodb://admin:admin123@localhost:27017/userdb_dev?authSource=admin
+      auto-index-creation: true
+
+# Logging configuration - DEBUG level for development
+logging:
+  level:
+    "[com.eazystore]": DEBUG
+    "[org.springframework.data.mongodb.core.MongoTemplate]": DEBUG

@@ -1,0 +1,14 @@
+# =============================================================================
+# UAT (User Acceptance Testing) Environment Configuration
+# =============================================================================
+
+spring:
+  data:
+    mongodb:
+      uri: mongodb://admin:admin123@localhost:27017/userdb_uat?authSource=admin
+      auto-index-creation: true
+
+# Logging configuration - INFO level for UAT
+logging:
+  level:
+    "[com.eazystore]": INFO

@@ -1,0 +1,9 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Java source files
+*.java text eol=lf
+
+# XML and properties files
+*.xml text eol=lf
+*.properties text eol=lf
